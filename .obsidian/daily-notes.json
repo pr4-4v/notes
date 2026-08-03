@@ -1,0 +1,5 @@
+{
+  "format": "YYYY/MMM/[Day] DD",
+  "folder": "Tasks",
+  "template": "Templates/Daily"
+}

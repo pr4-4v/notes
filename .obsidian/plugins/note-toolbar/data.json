@@ -1,0 +1,949 @@
+{
+  "debugEnabled": false,
+  "defaultToolbar": null,
+  "editorMenuAsToolbar": false,
+  "editorMenuToolbar": null,
+  "emptyViewToolbar": null,
+  "export": {
+    "includeIcons": true,
+    "replaceVars": true,
+    "useDataEls": true,
+    "useIds": true
+  },
+  "folderMappings": [],
+  "icon": "circle-ellipsis",
+  "keepPropsState": false,
+  "lockCallouts": false,
+  "obsidianUiVisibility": {},
+  "onboarding": {
+    "startup-help-view": true,
+    "startup-help-welcome": true,
+    "default-f53f495b-8cb4-46b5-88c9-222a2f84ac5f": true
+  },
+  "ribbon": [],
+  "rules": [],
+  "scriptingEnabled": false,
+  "showEditInFabMenu": false,
+  "showLaunchpad": false,
+  "showToolbarIn": {
+    "audio": false,
+    "bases": false,
+    "canvas": false,
+    "image": false,
+    "kanban": false,
+    "pdf": false,
+    "video": false
+  },
+  "showToolbarInFileMenu": false,
+  "showToolbarInOther": "",
+  "showWhatsNew": true,
+  "textToolbar": null,
+  "textToolbarOnKeyboard": true,
+  "toolbarProp": "notetoolbar",
+  "toolbars": [
+    {
+      "uuid": "f53f495b-8cb4-46b5-88c9-222a2f84ac5f",
+      "commandPosition": "float",
+      "customClasses": "",
+      "defaultItem": null,
+      "defaultStyles": [
+        "border",
+        "even",
+        "sticky"
+      ],
+      "hasCommand": true,
+      "items": [
+        {
+          "uuid": "e6202898-aeab-424a-ba82-03447503e577",
+          "icon": "lucide-undo-2",
+          "label": "Undo",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "f9ee110e-641f-4b33-af99-d3b4f2b358d6",
+          "icon": "lucide-redo-2",
+          "label": "Redo",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "ba148698-a4f6-453c-b252-467e81cc0238",
+          "icon": "",
+          "label": "",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "separator"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "e1e1681e-636b-43ab-8eff-ca1a30e04e3d",
+          "icon": "lucide-heading",
+          "label": "Headings",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Toggle heading",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:set-heading",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "e61264e6-a5aa-4f94-a3dd-4430a10b9bd8",
+          "icon": "lucide-bold",
+          "label": "Bold",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Toggle bold",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:toggle-bold",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "c5ded367-5d6d-41f1-9f02-a96ccbbc3306",
+          "icon": "lucide-italic",
+          "label": "Italic",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Toggle italic",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:toggle-italics",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "a7792761-ac5d-46da-9239-f164431ce03e",
+          "icon": "lucide-link-2",
+          "label": "Link",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Insert Markdown link",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:insert-link",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "a35ca865-5c1f-4c4e-99c5-788a025aa5db",
+          "icon": "",
+          "label": "",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "separator"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "c5e49b7f-5de8-4883-9ccd-d83dc7ed0e3c",
+          "icon": "bracket-glyph",
+          "label": "Internal Link",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Add internal link",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:insert-wikilink",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "a72850bc-9908-47e8-8f0f-309036c7859b",
+          "icon": "lucide-tag",
+          "label": "Tag",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Add tag",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:insert-tag",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "a8b283dc-7157-4944-9fd3-fc1f2379d9bd",
+          "icon": "lucide-sticky-note",
+          "label": "Embed",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Add embed",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:insert-embed",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "adb0ba6c-5432-46f4-940d-dd48e11f97b3",
+          "icon": "lucide-paperclip",
+          "label": "Attachment",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Insert attachment",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:attach-file",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "c48052e5-4bc7-4a11-9dc2-ad56e12df843",
+          "icon": "",
+          "label": "",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "separator"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "e1733cc3-ef4a-4898-9f4e-a32f5c7d289e",
+          "icon": "lucide-square-check-big",
+          "label": "Checkbox",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Toggle checkbox status",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:toggle-checklist-status",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "ada50778-1e10-48e8-9964-8820de6d0f22",
+          "icon": "lucide-highlighter",
+          "label": "Highlight",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Toggle highlight",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:toggle-highlight",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "f13a0de2-8520-41c5-ae26-26514fb0ec37",
+          "icon": "lucide-code-2",
+          "label": "Code",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Toggle code",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:toggle-code",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "e594880a-dc45-4147-a8f5-0c37f74ea357",
+          "icon": "lucide-quote",
+          "label": "Quote",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Toggle blockquote",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:toggle-blockquote",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "c4d33aa3-bf43-447c-8d77-2d6ba498261e",
+          "icon": "",
+          "label": "",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "separator"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "d335a6d0-d661-42d6-8eca-9a9d7a8431b0",
+          "icon": "lucide-table",
+          "label": "Table",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Insert table",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:insert-table",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "d0726c9c-d24d-48e4-8100-6df0b3059b4e",
+          "icon": "lucide-align-left",
+          "label": "Align Left",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Table: Align left",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:table-col-align-left",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "b0348841-7a75-45e9-9aed-bb3c6d115871",
+          "icon": "lucide-align-center",
+          "label": "Align Center",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Table: Align center",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:table-col-align-center",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "f9e7c078-0b25-438d-bdee-bd3a2cd29d09",
+          "icon": "lucide-align-right",
+          "label": "Align Right",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Table: Align right",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "editor:table-col-align-right",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "c5d1c6a4-cd35-4433-9dd6-8a8b2578aab0",
+          "icon": "",
+          "label": "",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "",
+            "hasVars": false,
+            "type": "separator"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        },
+        {
+          "uuid": "a3689aca-94aa-403b-8fe6-2dd4b430b91a",
+          "icon": "lucide-circle-ellipsis",
+          "label": "Settings",
+          "tooltip": "",
+          "hasCommand": false,
+          "inGallery": false,
+          "link": "Note Toolbar: Toolbar settings",
+          "linkAttr": {
+            "commandCheck": false,
+            "commandId": "note-toolbar:open-toolbar-settings",
+            "hasVars": false,
+            "type": "command"
+          },
+          "visibility": {
+            "desktop": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "mobile": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "tablet": {
+              "components": [
+                "icon",
+                "label"
+              ]
+            },
+            "viewMode": "all"
+          }
+        }
+      ],
+      "mobileStyles": [
+        "mctr",
+        "mevn"
+      ],
+      "name": "Mobile",
+      "position": {
+        "desktop": {
+          "allViews": {
+            "position": "props"
+          }
+        },
+        "mobile": {
+          "allViews": {
+            "position": "props"
+          }
+        },
+        "tablet": {
+          "allViews": {
+            "position": "props"
+          }
+        }
+      },
+      "updated": "2026-06-29T05:25:46.165Z"
+    }
+  ],
+  "version": 20260703.1,
+  "webviewerToolbar": null,
+  "whatsnew_version": "0"
+}

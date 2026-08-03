@@ -1,0 +1,280 @@
+{
+  "main": {
+    "id": "98c62333f1845be4",
+    "type": "split",
+    "children": [
+      {
+        "id": "5f5c1ecabe42aace",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "18ce15515fba3e9f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Tasks/2026/Jul/Day 29.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Day 29"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bdafea61c58cd886",
+    "type": "split",
+    "children": [
+      {
+        "id": "145108aa81986348",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "be5b22c43b91d509",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "9d23b60ec4f5345e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "05bd1064477dba21",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "9dddbd6a96587a2f",
+            "type": "leaf",
+            "state": {
+              "type": "mk-path-view",
+              "state": {},
+              "icon": "layout-grid",
+              "title": "Navigator"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f8040378d480d22e",
+    "type": "split",
+    "children": [
+      {
+        "id": "0afa3cf87b3f9ff9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bb55ac63ef69631e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Tasks/2026/Jul/Day 29.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "ebc2bd67252251d9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Definitions/Citations & Referencing.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Citations & Referencing"
+            }
+          },
+          {
+            "id": "5c9163e978d8e3a6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "dcdc9f1465ef700d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "542d63e1160f5816",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Definitions/Citations & Referencing.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Citations & Referencing"
+            }
+          },
+          {
+            "id": "6a9a836c6245411b",
+            "type": "leaf",
+            "state": {
+              "type": "planner-timeline",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Timeline"
+            }
+          },
+          {
+            "id": "b89c888ed3203c03",
+            "type": "leaf",
+            "state": {
+              "type": "planner-time-tracker",
+              "state": {},
+              "icon": "timer",
+              "title": "Time Tracker"
+            }
+          }
+        ]
+      },
+      {
+        "id": "97e5df673a51cd12",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b650ed5997f4dcb3",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 324.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "omnisearch:Omnisearch": false,
+      "command-palette:Open command palette": false,
+      "ribbon-divider:ribbon-divider-15c67a15-0701-4f87-bbb9-b94b43377a16": false,
+      "graph:Open graph view": false,
+      "ribbon-divider:ribbon-divider-6710759c-beaf-4fa5-99c0-6bcfdec4e25e": false,
+      "canvas:Create new canvas": false,
+      "bases:Create new base": false,
+      "ribbon-divider:ribbon-divider-2373cfa2-89df-4d2f-996c-19063968cd7d": false,
+      "daily-notes:Open today's daily note": false,
+      "obsidian-day-planner:Open Multi-Day View": false,
+      "obsidian-day-planner:Open Timeline": false,
+      "ribbon-divider:ribbon-divider-207c335e-22f8-49e3-b25d-df462df88176": false,
+      "templates:Insert template": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "18ce15515fba3e9f",
+  "lastOpenFiles": [
+    "Definitions/Citations & Referencing.md",
+    "Tasks/2026/Jul/Day 29.md",
+    "Tags/__Tags.md",
+    "Tags/Tags.md",
+    "Tags/Assignment.md",
+    "Definitions/__Definitions.md",
+    "Definitions/Untitled.md",
+    "Definitions/Evidence/Evidence.md",
+    "Definitions/Citation.md",
+    "Definitions/Evidence/Case Study.md",
+    "Units/1 Name/__1 Name.md",
+    "Units/__Units.md",
+    "Units/Units.md",
+    "Index.base",
+    "Getting Started.md",
+    "TODO.md",
+    "Tags/Definitions.md",
+    "Tags/#Definitions.md",
+    "Flashcards/Flashcards.md",
+    "Definitions/Evidence/Poster.md",
+    "Definitions/Evidence/Reflective Journal.md",
+    "Definitions/Evidence/Production of Plan.md",
+    "Definitions/Evidence/Presentation.md",
+    "Definitions/Evidence/Team Task.md",
+    "Definitions/Evidence/Role Play.md",
+    "Definitions/Evidence/Simulated Activity.md",
+    "Definitions/Evidence/Written Task or Report.md",
+    "Definitions/Evidence",
+    "Definitions/Keywords",
+    "Tasks/Archive.base",
+    "Tags",
+    "Tasks/2026/Jul",
+    "Templates/scripts/daily_backup.js",
+    "Templates/scripts/New Text Document.txt",
+    "Templates/scripts/daily.js",
+    "Templates/scripts/tmp.js",
+    "Untitled.canvas"
+  ]
+}

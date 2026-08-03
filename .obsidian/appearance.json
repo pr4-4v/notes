@@ -1,0 +1,8 @@
+{
+  "accentColor": "#454545",
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "readme_fix"
+  ],
+  "cssTheme": ""
+}

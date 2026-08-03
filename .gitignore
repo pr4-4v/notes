@@ -1,0 +1,4 @@
+# Remove any private folders / files
+.env
+nightly.log
+Private/

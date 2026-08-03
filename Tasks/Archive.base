@@ -1,0 +1,20 @@
+filters:
+  and:
+    - file.inFolder("Tasks")
+    - "!(file.name.toString() == this.file.name.toString())"
+views:
+  - type: table
+    name: Table
+    groupBy:
+      property: file.folder
+      direction: DESC
+    order:
+      - file.name
+      - file.links
+      - file.backlinks
+    sort:
+      - property: file.path
+        direction: ASC
+    columnSize:
+      file.name: 146
+      file.links: 371

@@ -1,0 +1,8 @@
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.path.contains("Units")
+        - and:
+            - file.path.contains("Units")

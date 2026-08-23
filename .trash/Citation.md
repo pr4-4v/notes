@@ -1,5 +1,0 @@
-## Hover
-
-
-## Details
-Pearson

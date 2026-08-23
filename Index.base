@@ -1,8 +1,11 @@
+formulas:
+  Hidden Underscores: if(!file.name.startsWith("__"), file.asLink())
 views:
   - type: table
     name: Table
     filters:
       and:
         - file.path.contains("Units")
-        - and:
-            - file.path.contains("Units")
+    order:
+      - file.name
+      - formula.Hidden Underscores

@@ -19,14 +19,20 @@
   "defaultDurationMinutes": 20,
   "minimalDurationMinutes": 5,
   "showTimestampInTaskBlock": false,
-  "showUncheduledTasks": true,
   "showUnscheduledNestedTasks": true,
   "showNow": true,
   "showNext": true,
-  "pluginVersion": "0.33.0",
+  "pluginVersion": "0.35.1",
   "showCompletedTasks": true,
   "showSubtasksInTaskBlocks": true,
-  "icals": [],
+  "icals": [
+    {
+      "name": "Moodle Calendar",
+      "email": "",
+      "url": "https://learn.cornerstone.edu.in/calendar/export_execute.php?userid=109&authtoken=2cbdf12af23a44182b00f844b7576443dc27ed61&preset_what=all&preset_time=custom",
+      "color": "#e0b152"
+    }
+  ],
   "colorOverrides": [],
   "releaseNotes": true,
   "taskStatusOnCreation": " ",
@@ -34,10 +40,11 @@
   "sortTasksInPlanAfterEdit": true,
   "firstDayOfWeek": "monday",
   "multiDayRange": "3-days",
-  "showTimelineInSidebar": true,
   "showActiveClockInStatusBar": true,
   "timelineColumns": {
     "planner": true,
     "timeTracker": false
-  }
+  },
+  "showUncheduledTasks": true,
+  "showTimelineInSidebar": true
 }

@@ -1,3 +1,4 @@
-# Jun 2026
+%% Begin Waypoint %%
 
-[[2026]]
+
+%% End Waypoint %%

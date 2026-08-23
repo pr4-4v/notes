@@ -3,19 +3,19 @@
   "search": "",
   "showTags": false,
   "showAttachments": false,
-  "hideUnresolved": true,
+  "hideUnresolved": false,
   "showOrphans": true,
   "collapse-color-groups": true,
   "colorGroups": [
     {
-      "query": "path:Tasks  ",
+      "query": "path:Tasks",
       "color": {
         "a": 1,
         "rgb": 14701138
       }
     },
     {
-      "query": "path:Definitions  ",
+      "query": "path:Definitions",
       "color": {
         "a": 1,
         "rgb": 14725458
@@ -27,18 +27,25 @@
         "a": 1,
         "rgb": 11657298
       }
+    },
+    {
+      "query": "path:Units  ",
+      "color": {
+        "a": 1,
+        "rgb": 5431378
+      }
     }
   ],
   "collapse-display": true,
   "showArrow": false,
   "textFadeMultiplier": 0,
-  "nodeSizeMultiplier": 0.993918918918919,
-  "lineSizeMultiplier": 1,
+  "nodeSizeMultiplier": 1.01407661164746,
+  "lineSizeMultiplier": 0.989660541887263,
   "collapse-forces": true,
   "centerStrength": 0.518713248970312,
   "repelStrength": 10,
   "linkStrength": 1,
-  "linkDistance": 68,
-  "scale": 0.20694094826582585,
+  "linkDistance": 250,
+  "scale": 0.13010662892386085,
   "close": true
 }

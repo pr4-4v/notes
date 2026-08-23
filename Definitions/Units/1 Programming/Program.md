@@ -1,0 +1,1 @@
+A program is a set of instructions a computer can follow to perform a task.

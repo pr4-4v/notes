@@ -13,21 +13,14 @@ SET "LOG_FILE=%~dp0nightly.log"
 	cd /d "D:\College\Notes"
 	git config --global --add safe.directory D:/College/Notes
 	
-	:: Set SSH and login
-	set GIT_SSH_COMMAND=ssh -i D:\\.useroot\\.ssh\\id_ed25519_pr4-4v
-	git config --local user.name "pr4-4v"
-	git config --local user.email "297937084+pr4-4v@users.noreply.github.com"
-	
 	:: Add and commit
 	git checkout nightly
-	git add -A --dry-run
+	git add -A
 	git commit -m "Nightly: %date% %time%"
 	
-	:: SSH Push to pr4-4v account
-	git push -u git@github.com:pr4-4v/notes.git nightly
-	
-	:: Cleanup
-	git checkout main
+	:: Push and switch branches
+	git push -u origin nightly
+	:: git checkout main
 	
 	echo.
 	echo Backup completed at %date% %time%

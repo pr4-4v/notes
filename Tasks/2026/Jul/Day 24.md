@@ -21,7 +21,7 @@ Each credit translates to 10 hours of learning.
 Since most units are 15 credits, each unit will need 150 hours of studying.
 Under those, it's split into a specific amount of guided learning and self study.
 
-Refer to [[Day 17]] for the amount of credits required to finish a certain level.
+Refer to [[Tasks/2026/Jul/Day 17]] for the amount of credits required to finish a certain level.
 #### Learning Outcomes
 A simple explanation of what kind of knowledge I will gain after finishing said unit.
 There are usually 4 learning outcomes per unit.

@@ -2882,7 +2882,7 @@ body.is-tablet .note-toolbar-menu[data-ntb-meta*="mgls"] {
 }
 
 .note-toolbar-setting-plugin-onboarding,
-.modal .modal-content .setting-item.note-toolbar-setting-plugin-onboarding:first-child {
+.modal.note-toolbar-setting-modal-container .modal-content .setting-item.note-toolbar-setting-plugin-onboarding:first-child {
     padding: var(--size-4-4);
     border-radius: 8px;
     border: solid 1px var(--color-accent-1);
@@ -3133,7 +3133,8 @@ body.is-tablet .note-toolbar-menu[data-ntb-meta*="mgls"] {
 
     }
 
-    & .note-toolbar-setting-item-tbar-name {
+    & .setting-item.note-toolbar-setting-item-tbar-name {
+        border-top: none;
         & .setting-item-control {
             display: flex;
             flex-wrap: wrap;
@@ -3163,6 +3164,11 @@ body.is-tablet .note-toolbar-menu[data-ntb-meta*="mgls"] {
             padding: var(--size-4-4);
             & .setting-item {
                 align-items: center;
+                padding-left: 0;
+                padding-right: 0;
+                &::before {
+                    display: none;
+                }
             }
             & > .setting-item:first-child {
                 padding-top: 0;
@@ -3362,6 +3368,7 @@ body.is-tablet .note-toolbar-menu[data-ntb-meta*="mgls"] {
     }
 
     & .setting-items.note-toolbar-setting-styles-group {
+        background-color: transparent;
         & .note-toolbar-setting-item-style .setting-item:not(.setting-item-heading)::before {
             border-top: none;
         }
@@ -4061,6 +4068,9 @@ input[type="text"].note-toolbar-setting-error,
             & .setting-items {
                 background-color: unset;
                 border: 1px solid var(--background-modifier-border);
+                & .setting-item {
+                    padding: var(--size-4-5);
+                }
                 & .setting-item-info {
                     display: initial;
                     & .setting-item-name {
@@ -4142,6 +4152,13 @@ input[type="text"].note-toolbar-setting-error,
 
 .note-toolbar-setting-field-error {
     color: var(--text-error);
+    & button.copy-code-button {
+        display: none;
+    }
+    & p {
+        margin-block-start: 0;
+        margin-block-end: 0;
+    }
 }
 
 .note-toolbar-sortablejs-list {

@@ -1,0 +1,1 @@
+Instructions which a computer can follow are written in a programming language.

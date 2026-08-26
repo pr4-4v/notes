@@ -9,5 +9,6 @@
   "quickadd",
   "waypoint",
   "code-emitter",
-  "templater-obsidian"
+  "templater-obsidian",
+  "obsidian-git"
 ]
